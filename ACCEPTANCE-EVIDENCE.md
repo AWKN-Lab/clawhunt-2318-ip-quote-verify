@@ -26,7 +26,9 @@
   - C 相原文件 SHA256 未变，原样重跑 17 passed
 - MANIFEST：14 个文件，`sha256sum -c MANIFEST.sha256` 全 OK
   （MANIFEST.sha256 自身与 evidence/*.log 不进清单，见 README）
-- 全新克隆验证：待推送后补记（克隆目录在家目录临时目录，验完删除）
+- 全新克隆验证通过：HEAD 954ef1047437fe27fa7fd90685c6cf0bfb0cd3c3 上
+  `bash setup.sh` 实测 `SELFTEST: PASS`（2318-clone-verify-20261127.log，
+  克隆目录在 ~/.tmp-2318-clone-verify，验完已删）
 
 ## 实现要点（与任务描述一致）
 

@@ -1,7 +1,7 @@
 A phase (original): exit=0
 17 passed in 0.05s
 M1-verbatim-check-inverted (tests/test_ac1_discard.py): exit=1 4 failed in 0.08s
-M2-timestamp-estimate-always-segment-start (tests/test_ac2_timestamps.py): exit=1 1 failed, 2 passed in 0.07s
+M2-timestamp-estimate-always-segment-start (tests/test_ac2_timestamps.py): exit=1 1 failed, 2 passed in 0.05s
 C phase (original files unchanged): SHA256 match
 C phase (original rerun): exit=0
 17 passed in 0.06s

@@ -31,6 +31,7 @@ bash setup.sh
 
 依次跑 pytest、变异自证、MANIFEST 核验，全部通过打印 `SELFTEST: PASS`。
 首次运行如无 pytest，会建本地 `.venv` 并按 `requirements.txt` 安装。
+全新克隆验证：HEAD 954ef104 上 `bash setup.sh` 实测 `SELFTEST: PASS`。
 
 ## 测试
 
